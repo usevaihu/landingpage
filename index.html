@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Free Software & AI Tools Reselling Workshop — Tools Square</title>
+<meta name="description" content="Join Mr. Vaibhav Chavan's free 90-min live Zoom workshop this weekend. Learn Software & AI Tools reselling with ₹7,000 in free bonuses. 3,500+ students enrolled." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Space Grotesk"', 'ui-sans-serif', 'system-ui'],
+          sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+        },
+        colors: {
+          background: '#1a1210',
+          foreground: '#faf7f2',
+          card: '#241816',
+          border: '#3a2822',
+          muted: '#2b1e1a',
+          'muted-foreground': '#b8a89e',
+          surface: '#241816',
+          'surface-2': '#2b1e1a',
+          flame: '#f26a2a',
+          'flame-glow': '#f2a84a',
+          gold: '#f2c94c',
+          whatsapp: '#25d366',
+          'whatsapp-dark': '#128c4a',
+          destructive: '#e2544a',
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; background:#1a1210; color:#faf7f2; }
+  h1,h2,h3,h4 { font-family:'Space Grotesk', ui-sans-serif, system-ui, sans-serif; letter-spacing:-0.02em; }
+  .bg-gradient-flame { background-image: linear-gradient(135deg, #f26a2a, #f2a84a); }
+  .bg-gradient-hero {
+    background-image:
+      radial-gradient(1200px 600px at 15% 10%, rgba(242,106,42,0.28), transparent 60%),
+      radial-gradient(900px 500px at 85% 90%, rgba(242,168,74,0.20), transparent 60%),
+      linear-gradient(180deg, #14100e, #1a1210);
+  }
+  .text-gradient-flame { background-image: linear-gradient(135deg, #f26a2a, #f2a84a); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .shadow-flame { box-shadow: 0 20px 60px -20px rgba(242,106,42,0.55); }
+  .shadow-elev { box-shadow: 0 12px 40px -12px rgba(0,0,0,0.6); }
+  @keyframes marquee { from { transform: translateX(0);} to { transform: translateX(-50%);} }
+  .animate-marquee { animation: marquee 40s linear infinite; }
+  @keyframes pulseGlow { 0%,100% { box-shadow: 0 0 0 0 rgba(242,106,42,0.5);} 50% { box-shadow: 0 0 0 16px rgba(242,106,42,0);} }
+  .animate-pulse-glow { animation: pulseGlow 2s ease-out infinite; }
+  [data-lucide] { width: 1em; height: 1em; }
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- MARQUEE -->
+<div class="overflow-hidden bg-gradient-flame text-black py-2 border-y border-flame">
+  <div class="flex whitespace-nowrap animate-marquee font-semibold text-sm">
+    <span class="mx-6">🔥 Weekend Workshop — Register Free • Limited Seats Every Weekend • ₹7,000 in Bonuses Included • Seats Filling Fast — Register Now • Software & AI Tools Reselling — Learn This Weekend 🔥</span>
+    <span class="mx-6">🔥 Weekend Workshop — Register Free • Limited Seats Every Weekend • ₹7,000 in Bonuses Included • Seats Filling Fast — Register Now • Software & AI Tools Reselling — Learn This Weekend 🔥</span>
+    <span class="mx-6">🔥 Weekend Workshop — Register Free • Limited Seats Every Weekend • ₹7,000 in Bonuses Included • Seats Filling Fast — Register Now • Software & AI Tools Reselling — Learn This Weekend 🔥</span>
+    <span class="mx-6">🔥 Weekend Workshop — Register Free • Limited Seats Every Weekend • ₹7,000 in Bonuses Included • Seats Filling Fast — Register Now • Software & AI Tools Reselling — Learn This Weekend 🔥</span>
+  </div>
+</div>
+
+<!-- LANDING VIEW -->
+<div id="landing">
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-hero">
+  <div class="relative max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-16 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <div class="inline-flex items-center gap-2 rounded-full bg-surface-2 border border-border px-4 py-2 text-xs md:text-sm">
+        <i data-lucide="flame" class="text-flame text-base"></i>
+        <span class="font-semibold">3,500+ Students Enrolled</span>
+        <span class="text-muted-foreground">•</span>
+        <span>Free Weekend Workshop</span>
+        <span class="text-muted-foreground">•</span>
+        <span class="text-flame-glow font-semibold">Limited Seats</span>
+      </div>
+      <h1 class="mt-5 text-4xl md:text-6xl font-bold leading-[1.05]">
+        Learn <span class="text-gradient-flame">Software & AI Tools</span> Reselling Business — Free Live Workshop This Weekend
+      </h1>
+      <p class="mt-5 text-lg text-muted-foreground max-w-xl">
+        Join this FREE 90-minute live Zoom workshop and discover the exact reselling system for software & AI tools — step-by-step, beginner-friendly, and designed for the Indian market.
+      </p>
+      <ul class="mt-6 space-y-2 text-sm md:text-base" id="heroBullets"></ul>
+      <div class="mt-8">
+        <p class="flex items-center gap-2 text-sm text-muted-foreground mb-3">
+          <i data-lucide="clock" class="text-flame"></i> Next Session Starts In:
+        </p>
+        <div id="countdown1" class="flex gap-2 md:gap-3"></div>
+      </div>
+      <div class="mt-8 flex flex-wrap items-center gap-4">
+        <a href="#register" class="inline-flex items-center gap-2 rounded-lg bg-gradient-flame text-black font-bold px-6 py-3 shadow-flame hover:brightness-110 transition">
+          Register For FREE Workshop <i data-lucide="arrow-right"></i>
+        </a>
+        <div class="flex items-center gap-2 text-sm">
+          <i data-lucide="users" class="text-flame"></i>
+          <span class="text-muted-foreground">Join 3,500+ students already learning</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:justify-self-end w-full max-w-md">
+      <!-- FORM -->
+      <form id="register" class="rounded-2xl bg-card border border-border p-6 md:p-8 shadow-elev">
+        <div class="flex items-center gap-2 mb-4">
+          <i data-lucide="gift" class="text-gold"></i>
+          <p class="text-sm text-gold font-semibold">Get ₹7,000 in bonuses — Free for all registrants</p>
+        </div>
+        <h3 class="text-2xl font-bold mb-1">Register For FREE Workshop</h3>
+        <p class="text-sm text-muted-foreground mb-6">Join 3,500+ students already learning</p>
+        <div class="space-y-4">
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Your Full Name *</label>
+            <input required name="name" maxlength="100" placeholder="Enter your full name"
+              class="w-full mt-1 rounded-lg bg-surface-2 border border-border px-4 py-3 placeholder:text-muted-foreground focus:border-flame focus:outline-none focus:ring-2 focus:ring-flame/30 transition" />
+          </div>
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Email Address *</label>
+            <input required type="email" name="email" maxlength="255" placeholder="yourname@gmail.com"
+              class="w-full mt-1 rounded-lg bg-surface-2 border border-border px-4 py-3 placeholder:text-muted-foreground focus:border-flame focus:outline-none focus:ring-2 focus:ring-flame/30 transition" />
+          </div>
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">WhatsApp Number *</label>
+            <div class="flex gap-2 mt-1">
+              <span class="rounded-lg bg-surface-2 border border-border px-3 flex items-center text-sm font-medium">+91</span>
+              <input required type="tel" name="phone" pattern="[0-9]{10}" placeholder="98765 43210"
+                class="w-full rounded-lg bg-surface-2 border border-border px-4 py-3 placeholder:text-muted-foreground focus:border-flame focus:outline-none focus:ring-2 focus:ring-flame/30 transition" />
+            </div>
+            <p class="text-xs text-muted-foreground mt-1">Your bonus bundle and Zoom link will be sent here within 5 minutes</p>
+          </div>
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Current Profession</label>
+            <select name="profession" class="w-full mt-1 rounded-lg bg-surface-2 border border-border px-4 py-3 focus:border-flame focus:outline-none focus:ring-2 focus:ring-flame/30 transition">
+              <option value="">Select your profession...</option>
+              <option>Working Professional</option>
+              <option>Small Business Owner</option>
+              <option>Student</option>
+              <option>Freelancer</option>
+              <option>Homemaker</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <button class="w-full rounded-lg bg-gradient-flame text-black font-bold py-4 shadow-flame hover:brightness-110 transition flex items-center justify-center gap-2 animate-pulse-glow">
+            Reserve My Free Seat Now <i data-lucide="arrow-right"></i>
+          </button>
+          <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-muted-foreground pt-2">
+            <span class="flex items-center gap-1"><i data-lucide="ban" class="text-flame"></i> No Spam</span>
+            <span class="flex items-center gap-1"><i data-lucide="mail-check" class="text-whatsapp"></i> Instant Confirmation</span>
+            <span class="flex items-center gap-1"><i data-lucide="lock" class="text-gold"></i> 100% Free</span>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="relative border-t border-border bg-surface/70 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center" id="statsStrip"></div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section class="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24">
+  <div class="text-center max-w-3xl mx-auto">
+    <div class="inline-flex items-center gap-2 text-flame text-sm font-semibold uppercase tracking-[0.2em] mb-3"><span class="text-flame-glow">◆</span> Workshop Curriculum</div>
+    <h2 class="text-3xl md:text-5xl font-bold">What You'll Master In 90 Minutes</h2>
+    <p class="mt-4 text-muted-foreground">A step-by-step curriculum built for beginners — no fluff, no theory. Only actionable strategies you can implement immediately.</p>
+  </div>
+  <div class="mt-12 grid md:grid-cols-2 gap-5" id="curriculum"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-surface/50 border-y border-border py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-4 md:px-8">
+    <div class="text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 text-flame text-sm font-semibold uppercase tracking-[0.2em] mb-3"><span class="text-flame-glow">◆</span> Student Results</div>
+      <h2 class="text-3xl md:text-5xl font-bold">Real Students. Real Numbers. <span class="text-gradient-flame">Real Results.</span> 💰</h2>
+      <p class="mt-4 text-muted-foreground">These aren't cherry-picked stories. This is what consistent application of the workshop framework looks like.</p>
+    </div>
+    <div id="testimonials" class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    <p class="text-center text-sm text-muted-foreground mt-8 flex items-center justify-center gap-2">
+      <i data-lucide="shield-check" class="text-whatsapp"></i> 100% Authentic — Verified by Tools Square
+    </p>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24">
+  <div class="text-center max-w-3xl mx-auto">
+    <div class="inline-flex items-center gap-2 text-flame text-sm font-semibold uppercase tracking-[0.2em] mb-3"><span class="text-flame-glow">◆</span> Exclusive Bonuses</div>
+    <h2 class="text-3xl md:text-5xl font-bold">Register Today & Unlock <span class="text-gradient-flame">₹7,000 In Free Bonuses</span></h2>
+    <p class="mt-4 text-muted-foreground">Every registrant gets all bonuses delivered on WhatsApp — no catch, no upsell.</p>
+  </div>
+  <div id="bonuses" class="mt-12 grid md:grid-cols-3 gap-5"></div>
+  <div class="mt-10 rounded-2xl bg-gradient-flame p-6 md:p-8 text-center shadow-flame">
+    <p class="text-2xl md:text-3xl font-bold text-black">🎁 Total Bonus Value: ₹7,000 — Yours FREE When You Register</p>
+    <a href="#register" class="mt-5 inline-flex items-center gap-2 rounded-lg bg-background text-foreground font-bold px-6 py-3 hover:bg-surface-2 transition">
+      Claim My Free Seat + All Bonuses <i data-lucide="arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="bg-surface/50 border-y border-border py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4 md:px-8 text-center">
+    <h2 class="text-3xl md:text-5xl font-bold">This Workshop Is <span class="text-gradient-flame">Perfect For...</span></h2>
+    <div id="audience" class="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4"></div>
+    <a href="#register" class="mt-10 inline-flex items-center gap-2 rounded-lg bg-gradient-flame text-black font-bold px-6 py-3 shadow-flame hover:brightness-110 transition">
+      Reserve My Free Seat <i data-lucide="arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+<!-- SEATS -->
+<section class="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24 grid lg:grid-cols-2 gap-8">
+  <div class="rounded-2xl bg-card border border-border p-6 md:p-8 shadow-elev">
+    <h3 class="text-2xl font-bold flex items-center gap-2"><i data-lucide="calendar" class="text-flame"></i> Workshop Information</h3>
+    <div class="mt-6 grid grid-cols-2 gap-4" id="workshopInfo"></div>
+    <div class="mt-6">
+      <p class="flex items-center gap-2 text-sm text-muted-foreground mb-3"><i data-lucide="clock" class="text-flame"></i> Next Session Starts In:</p>
+      <div id="countdown2" class="flex gap-2 md:gap-3"></div>
+    </div>
+    <p class="mt-6 text-sm text-muted-foreground">Just a notebook + pen. Join 10 minutes early. Desktop preferred for best experience.</p>
+  </div>
+  <div class="rounded-2xl bg-gradient-hero border border-flame/40 p-6 md:p-8 shadow-flame relative overflow-hidden">
+    <div class="inline-flex items-center gap-2 rounded-full bg-destructive/20 border border-destructive text-white text-xs font-bold uppercase tracking-widest px-3 py-1">
+      <i data-lucide="flame"></i> Seats Are Limited
+    </div>
+    <h3 class="text-2xl md:text-3xl font-bold mt-4">Live Seat Counter</h3>
+    <p class="text-muted-foreground text-sm mt-2">To ensure quality interaction and personal attention, this workshop is strictly limited. Registration closes once capacity is reached.</p>
+    <div class="mt-8 flex items-center gap-4">
+      <div class="text-7xl md:text-8xl font-bold text-gradient-flame tabular-nums">23</div>
+      <div>
+        <div class="font-bold text-xl">spots left</div>
+        <div class="text-xs text-muted-foreground">Updates in real-time</div>
+      </div>
+    </div>
+    <a href="#register" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-gradient-flame text-black font-bold px-6 py-3 shadow-flame hover:brightness-110 transition">
+      Secure My Spot Now <i data-lucide="arrow-right"></i>
+    </a>
+    <p class="text-xs text-muted-foreground mt-3">Registration takes less than 60 seconds</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-surface/50 border-y border-border py-16 md:py-24">
+  <div class="max-w-3xl mx-auto px-4 md:px-8">
+    <div class="text-center">
+      <div class="inline-flex items-center gap-2 text-flame text-sm font-semibold uppercase tracking-[0.2em] mb-3"><span class="text-flame-glow">◆</span> Got Questions?</div>
+      <h2 class="text-3xl md:text-5xl font-bold">Frequently Asked Questions</h2>
+    </div>
+    <div id="faqs" class="mt-10 space-y-3"></div>
+    <div class="text-center mt-10">
+      <a href="#register" class="inline-flex items-center gap-2 rounded-lg bg-gradient-flame text-black font-bold px-6 py-3 shadow-flame hover:brightness-110 transition">
+        Reserve My Free Seat Now <i data-lucide="arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="max-w-4xl mx-auto px-4 md:px-8 py-16 md:py-24 text-center">
+  <div class="inline-flex items-center gap-2 text-flame text-sm font-semibold uppercase tracking-[0.2em] mb-3"><span class="text-flame-glow">◆</span> Last Call</div>
+  <h2 class="text-3xl md:text-5xl font-bold">Your Software Reselling Business <span class="text-gradient-flame">Starts This Weekend</span></h2>
+  <p class="mt-4 text-muted-foreground">3,500+ students have already taken this step. The only difference between where you are and where they are is one decision.</p>
+  <div id="finalList" class="mt-8 grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto text-left"></div>
+  <div id="countdown3" class="mt-10 flex justify-center gap-2 md:gap-3"></div>
+  <a href="#register" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-gradient-flame text-black font-bold px-8 py-4 text-lg shadow-flame hover:brightness-110 transition animate-pulse-glow">
+    YES — Register Me For FREE Now <i data-lucide="arrow-right"></i>
+  </a>
+  <p class="text-xs text-muted-foreground mt-4 flex items-center justify-center gap-2"><i data-lucide="lock"></i> Your data is 100% safe. No spam. No credit card. Cancel anytime.</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-border bg-surface/50">
+  <div class="max-w-7xl mx-auto px-4 md:px-8 py-10">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <i data-lucide="zap" class="text-flame"></i>
+        <span class="font-bold">Tools Square</span>
+      </div>
+      <div class="flex items-center gap-3 text-muted-foreground">
+        <a href="https://chat.whatsapp.com/LGr3rpT7NWOChJzC54Z24I" target="_blank" rel="noreferrer" aria-label="WhatsApp" class="hover:text-whatsapp transition"><i data-lucide="message-circle"></i></a>
+        <a href="#" aria-label="Instagram" class="hover:text-flame transition"><i data-lucide="instagram"></i></a>
+      </div>
+    </div>
+    <p class="text-xs text-muted-foreground mt-6">© 2026 Tools Square. All Rights Reserved. This site is not affiliated with or endorsed by Facebook™, Instagram™, Meta™, or any other platform. This workshop is for educational purposes only. Income results shared are examples and are not guaranteed.</p>
+  </div>
+</footer>
+
+</div><!-- /#landing -->
+
+<!-- THANK YOU VIEW -->
+<div id="thankyou" class="hidden bg-gradient-hero min-h-screen">
+  <div class="max-w-3xl mx-auto px-4 md:px-8 py-16 md:py-24">
+    <div class="text-center">
+      <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-flame shadow-flame mb-6 animate-pulse-glow">
+        <i data-lucide="check-circle-2" class="text-black text-4xl"></i>
+      </div>
+      <p class="text-flame font-semibold uppercase tracking-[0.25em] text-sm">Registration Confirmed</p>
+      <h1 class="mt-3 text-4xl md:text-6xl font-bold"><span id="tyName">You're In!</span> 🎉</h1>
+      <p class="mt-4 text-lg text-muted-foreground max-w-xl mx-auto">
+        One last step — join our official WhatsApp group to receive your Zoom link, workshop reminders, and all ₹7,000 in bonuses.
+      </p>
+    </div>
+    <div class="mt-10 rounded-3xl bg-card border-2 border-whatsapp/50 p-6 md:p-10 shadow-flame relative overflow-hidden">
+      <div class="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-whatsapp/20 blur-3xl"></div>
+      <div class="relative">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="rounded-xl bg-whatsapp p-3"><i data-lucide="message-circle" class="text-black text-2xl"></i></div>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-whatsapp font-bold">Step 1 of 1 — Required</p>
+            <h2 class="text-2xl md:text-3xl font-bold">Join The Workshop WhatsApp Group</h2>
+          </div>
+        </div>
+        <p class="text-muted-foreground">The Zoom joining link and bonus bundle are shared <span class="text-foreground font-semibold">only inside this group</span>. Please join now to secure your seat.</p>
+        <a href="https://chat.whatsapp.com/LGr3rpT7NWOChJzC54Z24I" target="_blank" rel="noreferrer"
+           class="mt-6 inline-flex items-center justify-center gap-3 w-full md:w-auto rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-black font-bold px-8 py-4 text-lg transition shadow-flame animate-pulse-glow">
+          <i data-lucide="message-circle"></i> Join WhatsApp Group Now <i data-lucide="arrow-right"></i>
+        </a>
+        <p class="text-xs text-muted-foreground mt-3">Tap the button above to open WhatsApp and join the group instantly.</p>
+      </div>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-4">
+      <div class="rounded-xl bg-card border border-border p-5">
+        <div class="rounded-lg bg-gradient-flame p-2 w-fit shadow-flame mb-3"><i data-lucide="gift" class="text-black"></i></div>
+        <div class="font-bold">Bonuses Coming</div>
+        <p class="text-sm text-muted-foreground mt-1">₹7,000 in bonuses will be shared inside the group within 5 minutes.</p>
+      </div>
+      <div class="rounded-xl bg-card border border-border p-5">
+        <div class="rounded-lg bg-gradient-flame p-2 w-fit shadow-flame mb-3"><i data-lucide="video" class="text-black"></i></div>
+        <div class="font-bold">Zoom Link</div>
+        <p class="text-sm text-muted-foreground mt-1">Your Zoom link will be posted in the group before the session starts.</p>
+      </div>
+      <div class="rounded-xl bg-card border border-border p-5">
+        <div class="rounded-lg bg-gradient-flame p-2 w-fit shadow-flame mb-3"><i data-lucide="calendar" class="text-black"></i></div>
+        <div class="font-bold">This Weekend</div>
+        <p class="text-sm text-muted-foreground mt-1">Workshop runs live for 90 minutes. Join 10 minutes early.</p>
+      </div>
+    </div>
+    <div class="mt-10 text-center">
+      <button onclick="showLanding()" class="text-sm text-muted-foreground hover:text-foreground transition inline-flex items-center gap-1">
+        <i data-lucide="zap"></i> Back to home
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky WhatsApp -->
+<a href="https://chat.whatsapp.com/LGr3rpT7NWOChJzC54Z24I" target="_blank" rel="noreferrer"
+  class="fixed bottom-5 right-5 z-40 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-black p-4 shadow-flame animate-pulse-glow transition"
+  aria-label="Join WhatsApp group">
+  <i data-lucide="message-circle" class="text-2xl"></i>
+</a>
+
+<script>
+  const heroBullets = [
+    "No coding. No technical skills needed.",
+    "Resell existing software & AI tools — no building required",
+    "Works for complete beginners — start from ₹0",
+    "Bonuses worth ₹7,000 FREE on registration",
+  ];
+  document.getElementById('heroBullets').innerHTML = heroBullets.map(t =>
+    `<li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="text-whatsapp shrink-0 mt-0.5"></i> ${t}</li>`
+  ).join('');
+
+  const stats = [
+    { i:'users', k:'3,500+', v:'Students Enrolled' },
+    { i:'gift', k:'₹7,000', v:'In Free Bonuses' },
+    { i:'video', k:'90 Min', v:'Live on Zoom' },
+    { i:'calendar', k:'This Weekend', v:'Next Session' },
+  ];
+  document.getElementById('statsStrip').innerHTML = stats.map(s =>
+    `<div class="flex flex-col items-center">
+      <i data-lucide="${s.i}" class="text-flame mb-1"></i>
+      <div class="text-2xl md:text-3xl font-bold">${s.k}</div>
+      <div class="text-xs md:text-sm text-muted-foreground">${s.v}</div>
+    </div>`).join('');
+
+  const curriculum = [
+    { i:'cpu', t:'AI Tools Reselling — The New Gold Rush', b:'Discover why AI tools are the hottest-selling products in India right now and how to profit from this wave without building anything yourself.' },
+    { i:'store', t:'Software Reselling Model — How It Actually Works', b:'The exact business model explained from scratch: how to source software licenses, set your pricing, and keep 60–80% margin on every sale.' },
+    { i:'target', t:'Finding Winning Products', b:'How to identify high-demand software and AI tools that people are already desperately searching for and willing to pay premium prices.' },
+    { i:'trending-up', t:'FB Reinvest Model', b:'The exact Facebook Reinvest framework — start small, reinvest profits into ads, and scale your reselling income predictably month after month.' },
+    { i:'rocket', t:'Setting Up Your Store in One Day', b:'Create a professional online software store without coding using free and low-cost tools — live demo included in the workshop.' },
+  ];
+  document.getElementById('curriculum').innerHTML = curriculum.map((c,i)=>`
+    <div class="rounded-2xl bg-card border border-border p-6 hover:border-flame/60 transition shadow-elev">
+      <div class="flex items-start gap-4">
+        <div class="rounded-xl bg-gradient-flame p-3 shadow-flame"><i data-lucide="${c.i}" class="text-black text-xl"></i></div>
+        <div class="flex-1">
+          <div class="flex items-center gap-3 mb-1">
+            <span class="text-flame font-bold text-sm">${String(i+1).padStart(2,'0')}</span>
+            <h3 class="text-xl font-bold">${c.t}</h3>
+          </div>
+          <p class="text-muted-foreground text-sm leading-relaxed">${c.b}</p>
+        </div>
+      </div>
+    </div>`).join('');
+
+  const testimonials = [
+    { n:'Niketa', r:'Earned ₹12,500 in just 1 day', q:'I was completely sceptical before the workshop. Right after applying Mr. Vaibhav Chavan\'s reselling system, I closed ₹12,500 in sales on my very first day.' },
+    { n:'Sunita', r:'Earned ₹20,000 in just 15 days', q:'I\'m a complete beginner with zero technical knowledge. After the workshop I set up my WhatsApp store and made ₹20,000 in just 15 days.' },
+    { n:'Digital Shubham', r:'Monthly revenue up to ₹1 Lakh', q:'Mr. Vaibhav Chavan breaks down the entire system so simply. Within a few months I was generating monthly revenue up to ₹1 lakh.' },
+    { n:'Digital Rajesh', r:'Generating revenue up to ₹1 Lakh', q:'Software & AI tools reselling is completely different — higher margins, no shipping, no returns. Now generating ₹1 lakh consistently.' },
+  ];
+  document.getElementById('testimonials').innerHTML = testimonials.map(t=>`
+    <div class="rounded-2xl bg-card border border-border p-6 shadow-elev flex flex-col">
+      <div class="flex gap-1 mb-3">${'<i data-lucide="star" class="text-gold fill-current"></i>'.repeat(5)}</div>
+      <div class="rounded-lg bg-gradient-flame text-black text-xs font-bold px-3 py-1.5 inline-block self-start mb-3">${t.r}</div>
+      <p class="text-sm text-muted-foreground italic flex-1">"${t.q}"</p>
+      <div class="mt-4 pt-4 border-t border-border flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-flame flex items-center justify-center font-bold text-black">${t.n[0]}</div>
+        <div><div class="font-semibold text-sm">${t.n}</div><div class="text-xs text-muted-foreground">Student</div></div>
+      </div>
+    </div>`).join('');
+
+  const bonuses = [
+    { i:'pen-tool', t:'Canva Pro — 1 Full Year Access', p:'₹4,000', d:'Premium templates, unlimited design tools, background remover', items:['Full Canva Pro for 12 months','Background remover','100M+ premium assets unlocked'] },
+    { i:'file-text', t:'Facebook & Instagram Ad Copy Swipe File', p:'₹2,000', d:'50+ proven high-converting ad copies from top info-product brands', items:['50+ proven ad copy templates','Hook + headline frameworks','CTR-tested creative briefs'] },
+    { i:'bar-chart-3', t:'AI Tools Business Starter Playbook', p:'₹1,000', d:'Step-by-step 30-day action plan: from setup to your first ₹10,000 sale', items:['30-day action calendar','Daily revenue checklist','First ₹10K sale roadmap'] },
+  ];
+  document.getElementById('bonuses').innerHTML = bonuses.map((b,i)=>`
+    <div class="relative rounded-2xl bg-card border border-border p-6 shadow-elev overflow-hidden">
+      <div class="absolute top-4 right-4 rounded-full bg-gold/20 text-gold text-[10px] font-bold uppercase tracking-widest px-2 py-1 border border-gold/40">Bonus #${i+1}</div>
+      <div class="rounded-xl bg-gradient-flame p-3 w-fit shadow-flame mb-4"><i data-lucide="${b.i}" class="text-black text-2xl"></i></div>
+      <h3 class="text-xl font-bold">${b.t}</h3>
+      <p class="text-sm text-muted-foreground mt-2">${b.d}</p>
+      <div class="mt-4 flex items-center gap-3">
+        <span class="line-through text-muted-foreground">${b.p}</span>
+        <span class="rounded-md bg-whatsapp/20 text-whatsapp border border-whatsapp/40 px-2 py-0.5 text-xs font-bold">FREE</span>
+      </div>
+      <div class="mt-4 pt-4 border-t border-border space-y-2">
+        ${b.items.map(it=>`<div class="flex items-start gap-2 text-sm"><i data-lucide="check-circle-2" class="text-whatsapp mt-0.5 shrink-0"></i> ${it}</div>`).join('')}
+      </div>
+    </div>`).join('');
+
+  const audience = [
+    ['briefcase','Working Professionals'],['store','Small Business Owners'],['video','Content Creators'],
+    ['shopping-bag','E-commerce Sellers'],['megaphone','Digital Marketers'],['handshake','Freelancers'],
+    ['building-2','Agency Owners'],['dollar-sign','Affiliate Marketers'],['graduation-cap','Coaches & Trainers'],
+    ['home','Real Estate Agents'],['sprout','Complete Beginners'],
+  ];
+  document.getElementById('audience').innerHTML = audience.map(a=>`
+    <div class="rounded-xl bg-card border border-border p-4 flex flex-col items-center gap-2 hover:border-flame/60 transition">
+      <i data-lucide="${a[0]}" class="text-flame text-xl"></i>
+      <span class="text-sm font-medium">${a[1]}</span>
+    </div>`).join('');
+
+  const info = [['When','Every Weekend'],['Duration','90 Minutes'],['Platform','Live on Zoom'],['Level','Beginner Friendly']];
+  document.getElementById('workshopInfo').innerHTML = info.map(d=>`
+    <div class="rounded-xl bg-surface-2 border border-border p-4">
+      <div class="text-xs uppercase tracking-widest text-muted-foreground">${d[0]}</div>
+      <div class="font-bold mt-1">${d[1]}</div>
+    </div>`).join('');
+
+  const faqs = [
+    { q:'When is the workshop and how do I join?', a:'After you register, join our WhatsApp group — the Zoom joining link will be shared in that same group before the workshop starts.' },
+    { q:'I have zero technical skills. Can I still do this?', a:'Absolutely. This workshop is designed for complete beginners. No coding, no tech background required — just an open mind and a notebook.' },
+    { q:'What exactly is software and AI tools reselling?', a:'You resell existing software licenses and AI tool subscriptions to businesses and individuals who need them — you keep 60–80% margin without building anything.' },
+    { q:'Will I get a recording if I can\'t attend live?', a:'Live attendance is strongly recommended for Q&A. Limited replay access is shared inside the WhatsApp group after the session.' },
+    { q:'What should I prepare before joining?', a:'Just a notebook + pen. Join 10 minutes early. Desktop or laptop preferred for the best experience.' },
+  ];
+  document.getElementById('faqs').innerHTML = faqs.map((f,i)=>`
+    <div class="rounded-xl bg-card border border-border overflow-hidden">
+      <button onclick="toggleFaq(${i})" class="w-full flex items-center justify-between text-left p-5 hover:bg-surface-2 transition">
+        <span class="font-semibold">${f.q}</span>
+        <i data-lucide="chevron-down" id="chev${i}" class="text-muted-foreground transition"></i>
+      </button>
+      <div id="ans${i}" class="hidden px-5 pb-5 text-sm text-muted-foreground">${f.a}</div>
+    </div>`).join('');
+
+  function toggleFaq(i){
+    const el = document.getElementById('ans'+i);
+    const c = document.getElementById('chev'+i);
+    el.classList.toggle('hidden');
+    c.classList.toggle('rotate-180');
+    c.classList.toggle('text-flame');
+  }
+
+  const finalList = [
+    'FREE 90-Min Live Zoom Workshop (Worth ₹2,999)',
+    '3 Exclusive Bonuses (Worth ₹7,000)',
+    'Live Q&A with Mr. Vaibhav Chavan',
+    'Actionable strategies you can use within 7 days',
+  ];
+  document.getElementById('finalList').innerHTML = finalList.map(x=>`
+    <div class="flex items-start gap-2 rounded-xl bg-card border border-border p-4">
+      <i data-lucide="check-circle-2" class="text-whatsapp shrink-0 mt-0.5"></i><span class="text-sm">${x}</span>
+    </div>`).join('');
+
+  // Countdown
+  const target = Date.now() + ((5*86400 + 19*3600 + 40*60 + 16) * 1000);
+  function renderCountdown() {
+    const diff = Math.max(0, target - Date.now());
+    const d = Math.floor(diff/86400000);
+    const h = Math.floor((diff/3600000)%24);
+    const m = Math.floor((diff/60000)%60);
+    const s = Math.floor((diff/1000)%60);
+    const html = [['Days',d],['Hours',h],['Mins',m],['Secs',s]].map(([l,v])=>`
+      <div class="flex flex-col items-center rounded-xl bg-surface-2 border border-border px-4 py-3 min-w-[72px]">
+        <span class="text-3xl md:text-4xl font-bold text-gradient-flame tabular-nums">${String(v).padStart(2,'0')}</span>
+        <span class="text-[10px] uppercase tracking-widest text-muted-foreground mt-1">${l}</span>
+      </div>`).join('');
+    ['countdown1','countdown2','countdown3'].forEach(id=>{
+      const e = document.getElementById(id); if (e) e.innerHTML = html;
+    });
+  }
+  renderCountdown();
+  setInterval(renderCountdown, 1000);
+
+  // Form submit → thank you
+  document.getElementById('register').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const name = (data.get('name')||'').toString().trim().split(' ')[0];
+    document.getElementById('tyName').textContent = name ? `You're In, ${name}!` : "You're In!";
+    document.getElementById('landing').classList.add('hidden');
+    document.getElementById('thankyou').classList.remove('hidden');
+    window.scrollTo({top:0, behavior:'smooth'});
+    lucide.createIcons();
+  });
+
+  function showLanding(){
+    document.getElementById('thankyou').classList.add('hidden');
+    document.getElementById('landing').classList.remove('hidden');
+    window.scrollTo({top:0, behavior:'smooth'});
+    lucide.createIcons();
+  }
+
+  lucide.createIcons();
+</script>
+</body>
+</html>
